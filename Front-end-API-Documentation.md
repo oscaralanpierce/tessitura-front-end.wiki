@@ -20,12 +20,12 @@ In the upper right corner of the screen there are 4 menus, the rightmost menu be
 The four menus accessible via the top nav bar are expected to work as follows. When a user clicks on one of the icons, the corresponding menu should appear, and the nav bar element should remain in focus whilst the menu is visible, regardless of mouse positioning. A click anywhere outside the menu, including on the same nav bar element, should cause the menu to close. However, this functionality is currently not working reliably. Although the menus consistently close as expected, they do not always open when the icons are clicked. Observations have indicated it is often necessary to click somewhere in the `#page-wrapper` area before clicking the icon.
 
 ### Side Nav Bar
-The side nav bar is currently non-functional and filled with placeholder elements. When there are second- or third-level menus, they are shown or hidden by clicking on the main `li`. Only one item can have second-level menus open at a time. 
+The side nav bar is currently filled mainly placeholder elements; however, the dashboard and task links are functional. The links do nothing if you are on the page they link to. Otherwise, they link normally. When there are second- or third-level menus, they are shown or hidden by clicking on the main `li`. Only one item can have second-level menus open at a time. 
 
 The side nav bar also has a non-functioning search tool.
 
 #### Technical Details
-The side nav bar is housed in a partial view called `DashboardSidebarView`, which is rendered when the dashboard is loaded and added as an element to the main `DashboardView`. 
+The side nav bar is housed in a partial view called `DashboardSidebarView`, which is rendered when the dashboard is loaded and added as an element to the main `DashboardView`. The dashboard links trigger Backbone routes except when the link leads to the current route. 
 
 ### Top Dash Widgets
 There are four small widgets at the top of the main dash. Each widget offers a numerical summary of some sort. Three of the widgets are currently placeholders; the left-most one, however, tells the user the number of incomplete tasks they have. It updates asynchronously when a task is added, deleted, or marked complete.
