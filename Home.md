@@ -1,1 +1,3 @@
 Welcome to the Canto front-end wiki! This wiki will be home to API documentation on the current state of the app, as well as detailed specs. Documentation pertains to how the app currently works; spec pertains to how it is supposed to work.
+
+This wiki will be home to most UX-related issues for the [Canto app](https://github.com/danascheider/canto). Specs given here, consequently may very well have implications for the back-end API as much as or more than the front end. When that happens, any issues will be added to back-end issue reporting as well as remaining in the specs/docs here.
