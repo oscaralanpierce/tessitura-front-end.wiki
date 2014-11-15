@@ -1,0 +1,1 @@
+Welcome to the Canto front-end wiki! This wiki will be home to API documentation on the current state of the app, as well as detailed specs. Documentation pertains to how the app currently works; spec pertains to how it is supposed to work.
