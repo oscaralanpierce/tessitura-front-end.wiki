@@ -1,0 +1,1 @@
+This article will break down UI specifications into minute detail. But right now I'm hungry.
