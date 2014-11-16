@@ -36,7 +36,7 @@ The top dash widgets are included in the partial view called `TopDashWidgets`, w
 Each of the four top dash widgets is a `div` of classes `.panel` and `.dash-widget`. Each also has a class of `.panel-primary`, `.panel-blue`, `.panel-yellow`, or `.panel-red`, which dictate the color of the panel header, and of the `a` and `span.pull-right` elements inside the panel when the panel is hovered over. The cursor is set to be a pointer when it passes over one of the widgets. Each widget will eventually be treated as a link to the view it summarizes, but that has not been implemented yet.
 
 ### Main Dash Area
-The main dash area will contain widgets or panels with relevant information. Currently, the only widget is the task list widget.
+The main dash area will contain widgets or panels with relevant information. Currently, the only widget is the task list widget.The main dash area is stored in a view partial called `dashboard-home`.
 
 #### Widgets - General
 Eventually, users will have some control over the placement, sizing, and selection of widgets on their dashboard. For now, widgets can only be opened or closed; they are open by default. All widgets are `div` elements of class `.panel`. The panel headings contain the name of the widget and a [Font Awesome](http://fortawesome.github.io/Font-Awesome/) icon representing it. When the cursor is over the panel, a minus sign appears on the top right corner of the panel header. When the user clicks the minus sign, the panel body slides up. When the panel is closed in this way, the minus sign is exchanged for a plus sign. Clicking the plus sign causes the panel body to expand. Neither the minus sign nor the plus sign will be visible when the cursor is not over the panel.
