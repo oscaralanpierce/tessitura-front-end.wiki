@@ -51,3 +51,6 @@ Clicking the task's title expands task details, enabling the user to see its dea
 Clicking the edit icon causes an edit form to appear. The edit form has fields for each task attribute, with the current values for that task as placeholders. When the form is submitted, the changes are sent to the server and the display is updated. Currently, no message is displayed if the task is invalid or the request fails.
 
 At the top of the list of tasks is a form with a single input and no label. The user can type a title in the input and press ENTER, whereupon a new task with that title will be added to the list and the view will update. In the future, I plan to have tasks just created from the dashboard be among those shown on the dashboard, but that functionality has not been implemented yet.
+
+## The Task View
+The main task view consists of a Kanban board with columns (in order from left to right) "Backlog", "New", "In Progress", and "Blocking". Currently, the same views as are in the dashboard task panel also render in the Kanban board, but that will change. The Kanban board only displays tasks at this point; you can't move tasks around or mark them complete. That, too, will change.
