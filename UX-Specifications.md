@@ -9,7 +9,7 @@ The attentive reader will notice that this spec document has separate requiremen
 * The login page should have a link for users to return to the homepage
 * The link to return to the homepage should lead to the homepage view.
 
-### Extant Functionality
+### Existing Functionality
 * The route for the login form should be /login
 * The login form should have fields for username and password
 * The login form should have a link for password recovery and login help
