@@ -15,6 +15,7 @@ The attentive reader will notice that this spec document has separate requiremen
 * The login form should have a link for password recovery and login help
 * User should be routed to their dashboard when they log in
 * The login page should reroute users to their dashboard if there is session data in the browser already
+
 ## Specs to add
 * Homepage  
 * Dashboard - Main
