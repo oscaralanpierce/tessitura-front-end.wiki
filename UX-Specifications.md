@@ -2,19 +2,43 @@ This page will be home to detailed specifications about where the project is goi
 
 The attentive reader will notice that this spec document has separate requirements for the presence of links and their functionality. The two are separated to reflect the fact that page design and app development are happening concurrently, so links may be added before the view they point to is developed.
 ## Login Page
-### Specified Functionality
+#### Specified Functionality
 * The link for password recovery and login help should lead to a help view
 * The login form should have a link for users to create an account
 * The "create account" link should lead to a view with an account creation form
 * The login page should have a link for users to return to the homepage
 * The link to return to the homepage should lead to the homepage view.
 
-### Existing Functionality
+#### Existing Functionality
 * The route for the login form should be /login
 * The login form should have fields for username and password
 * The login form should have a link for password recovery and login help
 * User should be routed to their dashboard when they log in
 * The login page should reroute users to their dashboard if there is session data in the browser already
+
+## Dashboard
+### Task List
+#### Specified Functionality
+* An algorithm should be implemented to display tasks in the dashboard widget based on status, priority,
+  age, and user settings
+* User should be able to reorder the tasks by dragging and dropping them on the list
+* When the tasks are reordered, the new order should be persisted
+* Task objects should not be able to be dropped outside the list or extend beyond it
+
+#### Existing Functionality
+* 10 tasks should be visible on the list widget
+* Only the title of the tasks should be visible
+* There should be a check-box next to each task to mark it complete
+* When the checkbox is checked, the task's status should be changed to complete and it should disappear
+  from the list
+* When the widget is hovered over, it should display a minimize/maximize icon in the upper right corner
+* When the minimize/maximize item is clicked, it should slide toggle the widget
+* When an individual task is hovered over, edit/delete icons should appear
+* When the delete icon is clicked, the item should be removed from the list and a delete request sent
+  to the server
+* When the edit icon is clicked, an edit form should appear
+* The edit form should be populated with the task's existing attributes
+* When the title is clicked, the item should expand to display all the task's information
 
 ## Specs to add
 * Homepage  
