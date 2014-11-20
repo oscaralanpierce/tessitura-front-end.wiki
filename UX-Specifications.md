@@ -1,6 +1,8 @@
-This page will be home to detailed specifications about where the project is going from here. This will probably have to be broken down into several smaller wiki pages in the future. These specs will contain information about salient functionality, but may also include details of design and implementation when having such details here will help my workflow.
+This page will be home to detailed specifications about where the project is going from here. Due to the agile workflows I am using for this project, the specs are a work in progress. This will probably have to be broken down into several smaller wiki pages in the future. These specs will contain information about salient functionality, but may also include details of design and implementation when having such details here will help my workflow.
 
 The attentive reader will notice that this spec document has separate requirements for the presence of links and their functionality. The two are separated to reflect the fact that page design and app development are happening concurrently, so links may be added before the view they point to is developed.
+
+Lastly, I will point out that specs referring to a collection, or a group or class of elements, will be listed as "specified", rather than "existing", until the listed functionality is fully implemented for the entire group or class.
 ## Login Page
 #### Specified Functionality
 * The link for password recovery and login help should lead to a help view
@@ -19,13 +21,17 @@ The attentive reader will notice that this spec document has separate requiremen
 ## Dashboard
 ### Side Navigation
 #### Specified Functionality
-* There should be a search bar
 * Search bar should search within app
 * Search results should be shown in an attractive view
-* 
+* Links should point to the given view
+* Router should actually navigate to the new view when the link is clicked
+* Second- and third-level links should be hidden by default
+* Only one link can have second- or third-level links visible at a time
+* When a link with multiple levels is clicked, the next immediate level should slide down
+* Links to the current view should not cause the page to load again
 
 #### Existing Functionality
-
+* There should be a search bar
 
 ### Top Dash Widgets
 #### Specified Functionality
