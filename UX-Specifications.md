@@ -17,6 +17,16 @@ The attentive reader will notice that this spec document has separate requiremen
 * The login page should reroute users to their dashboard if there is session data in the browser already
 
 ## Dashboard
+### Side Navigation
+#### Specified Functionality
+* There should be a search bar
+* Search bar should search within app
+* Search results should be shown in an attractive view
+* 
+
+#### Existing Functionality
+
+
 ### Top Dash Widgets
 #### Specified Functionality
 * Figures in the dashboard should be drawn from actual model data
@@ -36,8 +46,12 @@ The attentive reader will notice that this spec document has separate requiremen
 * User should be able to reorder the tasks by dragging and dropping them on the list
 * When the tasks are reordered, the new order should be persisted
 * Task objects should not be able to be dropped outside the list or extend beyond it
+* Quick-added tasks should appear at the top of the dashboard task list
 
 #### Existing Functionality
+* A "quick-add form", consisting of a single input for the title, should appear at the top
+  of the list
+* The quick-add form should create a task with the given title when the user presses enter
 * 10 tasks should be visible on the list widget
 * Only the title of the tasks should be visible
 * There should be a check-box next to each task to mark it complete
@@ -49,8 +63,13 @@ The attentive reader will notice that this spec document has separate requiremen
 * When the delete icon is clicked, the item should be removed from the list and a delete request sent
   to the server
 * When the edit icon is clicked, an edit form should appear
+* The edit and delete icons should not appear when the form appears
+* The edit form should have an update button, which updates the task on the server, and a cancel
+  button, which removes the edit form and brings back the task
+* The edit form should be pre-filled with existing values of the tasks properties
 * The edit form should be populated with the task's existing attributes
 * When the title is clicked, the item should expand to display all the task's information
+* In the expanded task view, values that are not set for the given task should not be shown
 
 ## Specs to add
 * Homepage  
