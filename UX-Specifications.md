@@ -17,6 +17,18 @@ The attentive reader will notice that this spec document has separate requiremen
 * The login page should reroute users to their dashboard if there is session data in the browser already
 
 ## Dashboard
+### Top Dash Widgets
+#### Specified Functionality
+* Figures in the dashboard should be drawn from actual model data
+* Figures should be updated asynchronously
+* Each link should point to the view with more information about that widget's figure
+
+#### Existing Functionality
+* There should be 4 widgets at the top of the dashboard with summary figures
+* The widgets should be able to be rearranged by dragging and dropping
+* Each widget should constitute a link
+* Widget text should change colors on hover to match the color of the widget heading
+
 ### Task List
 #### Specified Functionality
 * An algorithm should be implemented to display tasks in the dashboard widget based on status, priority,
