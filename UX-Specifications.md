@@ -12,26 +12,28 @@ Lastly, I will point out that specs referring to a collection, or a group or cla
 * The link to return to the homepage should lead to the homepage view.
 
 #### Existing Functionality
-* The route for the login form should be /login
+* The route for the login form should be /#login
 * The login form should have fields for username and password
 * The login form should have a link for password recovery and login help
 * User should be routed to their dashboard when they log in
 * The login page should reroute users to their dashboard if there is session data in the browser already
+* The login form should have a "Remember Me" checkbox
+* When the "Remember Me" checkbox is checked, the cookies should be stored for a year
 
 ## Dashboard
 ### Side Navigation
 #### Specified Functionality
 * Search bar should search within app
 * Search results should be shown in an attractive view
+
+#### Existing Functionality
+* There should be a search bar
+* Links to the current view should not cause the page to load again
 * Links should point to the given view
 * Router should actually navigate to the new view when the link is clicked
 * Second- and third-level links should be hidden by default
 * Only one link can have second- or third-level links visible at a time
 * When a link with multiple levels is clicked, the next immediate level should slide down
-* Links to the current view should not cause the page to load again
-
-#### Existing Functionality
-* There should be a search bar
 
 ### Top Dash Widgets
 #### Specified Functionality
@@ -49,9 +51,6 @@ Lastly, I will point out that specs referring to a collection, or a group or cla
 #### Specified Functionality
 * An algorithm should be implemented to display tasks in the dashboard widget based on status, priority,
   age, and user settings
-* User should be able to reorder the tasks by dragging and dropping them on the list
-* When the tasks are reordered, the new order should be persisted
-* Task objects should not be able to be dropped outside the list or extend beyond it
 * Quick-added tasks should appear at the top of the dashboard task list
 
 #### Existing Functionality
@@ -76,6 +75,14 @@ Lastly, I will point out that specs referring to a collection, or a group or cla
 * The edit form should be populated with the task's existing attributes
 * When the title is clicked, the item should expand to display all the task's information
 * In the expanded task view, values that are not set for the given task should not be shown
+* User should be able to reorder the tasks by dragging and dropping them on the list
+* When the tasks are reordered, the new order should be persisted
+* Task objects should not be able to be dropped outside the list or extend beyond it
+* When the checkbox to the left of the item is clicked, the item should be marked complete;
+  a check should appear in the box; a strikethrough should appear through the task's title,
+  and it should be removed from the collection after a moment
+* When the `backlog` icon is clicked, the task's `backlog` attribute should be set to true
+  and it should be removed from the collection.
 
 ## Specs to add
 * Homepage  
