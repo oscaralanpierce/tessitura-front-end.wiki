@@ -1,8 +1,13 @@
 This page will be home to detailed specifications about where the project is going from here. Due to the agile workflows I am using for this project, the specs are a work in progress. This will probably have to be broken down into several smaller wiki pages in the future. These specs will contain information about salient functionality, but may also include details of design and implementation when having such details here will help my workflow.
 
-The attentive reader will notice that this spec document has separate requirements for the presence of links and their functionality. The two are separated to reflect the fact that page design and app development are happening concurrently, so links may be added before the view they point to is developed.
+The attentive reader will notice that this spec document has separate requirements for the presence of links and their functionality. The two are separated to reflect the fact that page design and app development are happening concurrently, so links may be added before the view they point to is developed. Similarly, some specs seem offbeat, or obvious. This is surely the result of some problem we have experienced at some point that necessitated specifying such things.
 
 Lastly, I will point out that specs referring to a collection, or a group or class of elements, will be listed as "specified", rather than "existing", until the listed functionality is fully implemented for the entire group or class.
+
+## General
+#### Existing Functionality
+* Users should be able to refresh the page at any point and have it return to the view they're on.  
+
 ## Login Page
 #### Specified Functionality
 * The link for password recovery and login help should lead to a help view
